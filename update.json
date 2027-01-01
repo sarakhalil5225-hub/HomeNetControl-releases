@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.5.0",
+  "versionCode": 9,
+  "versionName": "2.6.0",
   "apkUrl": "https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk",
-  "changelog": "واجهة أنضف: محاذاة «الشهر كله» وإزالة التكرار من الشاشة الرئيسية، كل معلومة مرة واحدة بس."
+  "changelog": "وضع مدير ومُدار مع بعض في نفس التليفون، نسخة كل جهاز باينة ومين محتاج تحديث، إشارة متصل/قافل الشاشة/غير متصل، سجل إشعارات جوه البرنامج، من غير أرقام على الأيقونة، وكل جهاز يظهر مرة واحدة بس من غير تكرار."
 }
