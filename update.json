@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.9.1",
+  "versionCode": 14,
+  "versionName": "2.9.2",
   "apkUrl": "https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk",
-  "changelog": "إصلاح دخول الراوتر لكل الأنواع (ZTE WE وFiberhome وHuawei وTP-Link وغيرها) بطريقة كل راوتر الرسمية، والبيانات بتتكتب مرة واحدة وتتحفظ مشفرة والدخول بعد كده تلقائي، والتحكم كله بأزرار من جوه البرنامج، مع تشخيص قابل للنسخ لو حصلت مشكلة."
+  "changelog": "قائمة الأجهزة المتصلة من الراوتر نفسه (ZTE WE وغيره) مع أزرار فصل ورجوع وإيقاف وحصة لكل جهاز، ودخول راوتر أثبت، وتحديث أسهل: سهم التحديث ثم زرار واحد «تحديث الآن»."
 }
