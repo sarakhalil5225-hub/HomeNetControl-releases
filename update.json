@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.7.0",
+  "versionCode": 11,
+  "versionName": "2.8.0",
   "apkUrl": "https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk",
-  "changelog": "شيل كبسولة الشهر كله المقطوعة، زرار مسح الأوامر المعلقة، كل تليفون يظهر مرة واحدة بس، وبانر تحديث واضح في الرئيسية مع فحص عند فتح البرنامج وعند دوسة التحديث."
+  "changelog": "سطر حالة الجهاز بقى كبسولة نظيفة في سطر واحد: قافل الشاشة وآخر ظهور جنب بعض من غير ما الوقت ينزل تحت، وزرار حذف بقى اسمه حذف بس."
 }
