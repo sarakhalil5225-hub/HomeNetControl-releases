@@ -1,6 +1,1 @@
-{
-  "versionCode": 20,
-  "versionName": "2.9.8",
-  "apkUrl": "https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk",
-  "changelog": "كل جهاز بيظهر مرة واحدة بس حتى لو جه من مصدرين أو باندين واي فاي. الفصل ورجوع النت بقوا بيدوروا على صفحة الحظر الحقيقية في الراوتر ويرفضوا الصفحات الوهمية، مع تحقق بعد التنفيذ. الحصة فضلت موجودة: البرنامج بيدور على عدّادات استهلاك حقيقية في الراوتر ويجمعها لكل جهاز، ولو العدّ مش متاح بيقول كده بصراحة. التشخيص بقى فيه فحص ذاتي لنتيجة كل زرار."
-}
+{"versionCode":21,"versionName":"2.9.9","apkUrl":"https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk","changelog":"تركيز على فصل النت من الراوتر: اكتشاف أعمق لصفحة الحظر الحقيقية في ZTE وتشخيص أوضح."}
