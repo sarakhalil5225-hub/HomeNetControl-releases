@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"3.0.0","apkUrl":"https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk","changelog":"الفصل المؤقت من الراوتر بقى من صفحة Access Control الحقيقية: Black List على SSID1 وSSID5 مع قاعدة بالاسم والـMAC، والرجوع بيحذف القاعدة ويرجع No Filter، مع تحقق بعد كل خطوة."}
+{"versionCode":23,"versionName":"3.0.1","apkUrl":"https://github.com/sarakhalil5225-hub/HomeNetControl-releases/raw/main/HomeNetControl-latest.apk","changelog":"تخفيف نسخة الويب + بحث أعمق عن صفحة Access Control وتشخيص الحظر في الأول"}
